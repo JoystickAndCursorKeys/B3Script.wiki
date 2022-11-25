@@ -8,7 +8,7 @@ Welcome to the Basic-64/js wiki!
 BJ64 is a javascript implementation of Commodore64 basic, that is intended to run in the browser.
 It includes the full screen basic editor.
 
-![](https://raw.githubusercontent.com/JoystickAndCursorKeys/basic64-js/main/doc/screenshot.png)
+![](example1.png)
 
 Note: This is NOT a Commodore 64 (full) emulator. _What is the difference?_ [Check Here](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Not-emulation).
 
