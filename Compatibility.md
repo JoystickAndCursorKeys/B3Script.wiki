@@ -1,3 +1,4 @@
+The following foundation Basic commands and functions are supported:
 `abs`
 `and`
 `asc`
