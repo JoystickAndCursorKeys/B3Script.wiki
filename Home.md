@@ -5,15 +5,13 @@ Welcome to the B3Script wiki!
 [Short: "B3" (just like "W3")]
 
 
-B3 is a javascript implementation of Commodore64 basic, that is intended to run in the browser.
-It includes the full screen basic editor.
+B3 is a javascript implementation of Basic, that is intended to run in the browser.
+It includes a full screen Basic editor.
 
 ![](example1.png)
 
-Note: This is NOT a Commodore 64 (full) emulator. _What is the difference?_ [Check Here](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Not-emulation).
 
-
-For starting programming in Commodore basic, there are many resources online.
+For starting programming in Basic, there are many resources online.
 On that I can recommend is this one: [Commodore Basic on the C64 Wiki](https://www.c64-wiki.com/wiki/BASIC)
 
 
