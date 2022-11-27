@@ -6,7 +6,7 @@ Welcome to the B3Script wiki!
 
 
 B3 is a javascript implementation of Basic, that is intended to run in the browser.
-It includes a full screen Basic editor.
+It includes a full screen Basic editor.  B3 is based on generic (Commodore) Basic of the 70s, 80s and extends it do deal with HTML and web challenges.
 
 ![](example1.png)
 
@@ -17,16 +17,13 @@ On that I can recommend is this one: [Commodore Basic on the C64 Wiki](https://w
 
 # Goals
 
-* Runs in any (modern*) browser
-* No need to install
+* Make it easier to start programming
+* No need to install, just visit the B3 website, and start programming
 * Optimized for editing basic programs
 * Screen editor emulation. To get that look-and-feel from a Commodore computer.
-* Vic2 emulation (poke/peek); Sprites, Text mode, full PETSCII character set
-* PETSCII control characters. Example: clear/home. Colors: White, Black, Red, ...
-* Tries to be 99% basic compatible
-* Added modern features
-* Classic look and feel editing environment
-* Storage. Save / Load your programs to browser storage.
+* Graphics using HTML Canvas
+* HTML Commands
+* Embed in your HTML, and host it.
 
 # Examples
 Easy examples to copy and paste directly into the basic emulator.
