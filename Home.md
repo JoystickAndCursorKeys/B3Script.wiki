@@ -1,11 +1,11 @@
-# Basic64 JS, the Commodore 64 Basic Emulator
+# B3Script, embed Basic directly into HTML
 
-Welcome to the Basic-64/js wiki!
+Welcome to the B3Script wiki!
 
-(Short: BJ64)
+[Short: "B3" (just like "W3")]
 
 
-BJ64 is a javascript implementation of Commodore64 basic, that is intended to run in the browser.
+B3 is a javascript implementation of Commodore64 basic, that is intended to run in the browser.
 It includes the full screen basic editor.
 
 ![](example1.png)
