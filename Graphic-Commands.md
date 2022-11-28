@@ -1,6 +1,6 @@
 # Plotting pixels
 
---
+---
 The "plot" command, plots a pixel on the screen. 0,0 is top-left.
 
 Syntax: plot x,y
