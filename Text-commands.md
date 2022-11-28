@@ -17,6 +17,10 @@ to change the foreground and background color of the print and other text comman
 cls
 to clear the text (and graphics) screen
 
+---
+
+reverse
+to reverse the text. The background colors becomes the foreground color, and visa versa.
 
 # Screen dimensions
 
