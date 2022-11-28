@@ -1,0 +1,11 @@
+locate y,x
+to locate the cursor, for the next print command
+---
+center str$
+to print the string str$ on the current line, in the middle of the screen.
+---
+color fg, bg
+to change the foreground and background color of the print and other text commands
+---
+cls
+to clear the text (and graphics) screen
