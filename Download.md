@@ -14,7 +14,7 @@ Beginners: Please use the "Latest Stable" version.
 To start a project, you need a web server.  Either locally or hosted.
 If you want the easy way, you can host your project right here on GitHub.
 
-# Why can I not just open the HTML file, without a Webserver
+# Why can I not just open index.html, without a Webserver
 
 Browser are very strict about security nowadays, and have disabled many features, if they think they are not used securely.
 For example, loading an external library, from the local disk, is seen as insecure.  When working with HTML, you will find out, once 
