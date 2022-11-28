@@ -33,12 +33,6 @@ Easy examples to copy and paste directly into the basic emulator.
 Check here how compatible the emulator is with the Commodore 64.
 [Compatibility](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Compatibility)
 
-# Distribution
-
-You can either download the package (not yet), or go to the hosted website to use it.
-
-[Go to website](https://joystickandcursorkeys.github.io/basic64-js/index.html)
-
 
 # Why?
 Why did I create this implementation of commodore 64 basic?
