@@ -16,3 +16,8 @@ to change the foreground and background color of the print and other text comman
 
 cls
 to clear the text (and graphics) screen
+
+
+# Screen dimensions
+
+The functions rows() and columns() or cols(), return the text width or height of the screen in characters.
