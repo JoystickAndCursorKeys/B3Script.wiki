@@ -4,6 +4,8 @@ border x, changes the color of the page around the active area.
 
 display x, changes the display mode to the number selected.
 
+#
+
 Modes 0,1,2,3 are 80x30 characters text only mode.
 
 Modes 4,5,6,7 are 80x50 characters text only mode.
