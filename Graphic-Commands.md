@@ -16,3 +16,7 @@ c is the index color of the default 16 color palette.
 The "line" command, draws a line on the screen.
 
 Syntax: line x0,y0,x1,y1
+
+# Checking resolution
+
+The functions width() and height(), return respectively the x and y resolution of the "screen".
