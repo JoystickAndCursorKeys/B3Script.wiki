@@ -45,7 +45,7 @@ Also under it, create a file called index.html
 Now your directory should have 3 files.
 index.html, basicloader.js and basicworker.js
 
-Now open the file called index.html in your favourite editor.  
+Now open the file called index.html in your favorite editor.  
 If you do not know which one, just open it with notepad.  
 Now add the following text to make it look like this.  
   
@@ -61,5 +61,13 @@ Now add the following text to make it look like this.
 `</script>`  
 `</head>`  
 `</html>`  
+  
+Now navigate your web browser to LOCAL_BASE_URL/myfirstbasic
+You should now see 10 times the words "Hello World".
+
+**Congratulations**, now you have programmed your first program in B3.
+
+From here, only the sky is the limit.
+If you are not sure where to go next, you can google basic listings, and try to copy them into the HTML and see what happens.
 
 
