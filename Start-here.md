@@ -38,10 +38,17 @@ Once again, navigate to your HTMLROOT directory.
   
 Create a new folder called "myfirstbasic"  
 
-Under it, create a file called index.html  
+Download the zip file, and copy the two files to your new folder ( HTMLROOT/myfirstbasic )
 
-It should look like this.  
+Also under it, create a file called index.html  
 
+Now your directory should have 3 files.
+index.html, basicloader.js and basicworker.js
+
+Now open the file called index.html in your favourite editor.  
+If you do not know which one, just open it with notepad.  
+Now add the following text to make it look like this.  
+  
 `<html>`  
 `<head>`  
 `<script defer id="boot" type="module" src="basicloader.js"></script>`  
