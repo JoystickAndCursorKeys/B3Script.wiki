@@ -6,12 +6,30 @@ Here you can learn how to use B3 from scratch.
 Before you do anything, you need to install a Webserver on your local machine.
 Please follow the link to find out different options.
 
-## Step 1
+## Step 1 - Set up your environment
+
 Now you have a webserver installed on your local machine, you can go to the directory where the webserver serves up pages.  
 Let's call this directory HTMLROOT.  
-Navigate there, and create the following directory.  
+Also open a browser and point it to the URL and port your webserver is running on.  
+For example http://localhost.  Let's call this URL, LOCAL_BASE_URL
+
+* Navigate your webbrowser to your LOCAL_BASE_URL, and check that you see your webservers welcome page.  
+* Navigate to your HTMLROOT, and create the following directory.  
   
-myfirstbasic/  
+hellobasic/  
   
 Now create an empty file called "index.html"
+Open the file with Notepad or any other editor.
+And add the following text.
+`<html>`
+Hello Basic
+`</html>`
+  
+Now go again to your webbrowser, and change the url to LOCAL_BASE_URL/hellobasic  
+  
+Your webbrowser should now show a page that only says "Hello Basic"  
 
+If you got that, then **congratulations**.
+You managed the hardest part of setting up your basic environment.
+
+## Step 2 
