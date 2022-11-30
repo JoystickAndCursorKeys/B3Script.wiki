@@ -42,7 +42,7 @@ Under it, create a file called index.html
 
 It should look like this.  
 `
-<html>
+`<html>
 <head>
   <script defer id="boot" type="module" src="basicloader.js"></script>
 
