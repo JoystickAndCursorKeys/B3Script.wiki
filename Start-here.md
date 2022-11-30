@@ -42,16 +42,16 @@ Under it, create a file called index.html
 
 It should look like this.  
 
-`<html>`
-<head>
-  <script defer id="boot" type="module" src="basicloader.js"></script>
+`<html>`  
+`<head>`  
+`  <script defer id="boot" type="module" src="basicloader.js"></script>`  
+`  
+`  <script id="autorun.bas">`  
+`    10 FOR T = 1 TO 10`  
+`    20  PRINT "HELLO WORLD ";`  
+`    30 NEXT`  
+`  </script>`  
+`</head>`  
+`</html>`  
 
-  <script id="autorun.bas">
-    10 FOR T = 1 TO 10
-    20  PRINT "HELLO WORLD ";
-    30 NEXT
-  </script>
-</head>
-</html>
-`
 
