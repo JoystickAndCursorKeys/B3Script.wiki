@@ -22,7 +22,7 @@ Now create an empty file called "index.html"
 Open the file with Notepad or any other editor.
 And add the following text.
 `<html>`
-Hello Basic
+`Hello Basic`
 `</html>`
   
 Now go again to your webbrowser, and change the url to LOCAL_BASE_URL/hellobasic  
