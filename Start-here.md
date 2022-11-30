@@ -32,4 +32,26 @@ Your webbrowser should now show a page that only says "Hello Basic"
 If you got that, then **congratulations**.
 You managed the hardest part of setting up your basic environment.
 
-## Step 2 
+## Step 2 - make a first project
+
+Once again, navigate to your HTMLROOT directory.  
+  
+Create a new folder called "myfirstbasic"  
+
+Under it, create a file called index.html  
+
+It should look like this.  
+`
+<html>
+<head>
+  <script defer id="boot" type="module" src="basicloader.js"></script>
+
+  <script id="autorun.bas">
+    10 FOR T = 1 TO 10
+    20  PRINT "HELLO WORLD ";
+    30 NEXT
+  </script>
+</head>
+</html>
+`
+
