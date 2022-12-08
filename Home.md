@@ -26,30 +26,16 @@ On that I can recommend is this one: [Commodore Basic on the C64 Wiki](https://w
 * Graphics using HTML Canvas
 * HTML Commands
 * Embed in your HTML, and host it.
-
-# Examples
-Easy examples to copy and paste directly into the basic emulator.
-[Examples](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Examples)
-
 # Compatibility
 Check here how compatible the emulator is with the Commodore 64.
-[Compatibility](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Compatibility)
+[Compatibility](https://github.com/JoystickAndCursorKeys/B3Script/wiki/Compatibility)
 
 
 # Why?
-Why did I create this implementation of commodore 64 basic?
+Why did I create this implementation of browser based basic?
 
 ## Website
-Mostly because I wanted a website where I could just do cool C64 basic programming, without installing an emulator (such as VICE).
-
-## Keyboard
-Also, I find Emulators, as fantastic as they are, lacking when it comes to keyboard help.  And especially on old computers like the commodore
-64, keyboard layout / help, is crucial. Basic coding needs many PETSCII characters, and looking them up in a table again and again is tedious.
-
-Note: I found this out the hard way, when I tried to type in a listing from "Commodore Info" magazine, and found I am constantly trying to figure out which key combo to use.
-
-## Text files
-Also I want to be able to import / export / C64 basic programs as text files.  ".PRG" files are great, but impossible to edit in a modern editor.
+Mostly because I wanted a website where I could just do cool basic programming, without installing a basic language on my computer.
 
 ## Share
 I also wanted a way to share commodore 64 basic programs in an easy way, for example on facebook or twitter.
