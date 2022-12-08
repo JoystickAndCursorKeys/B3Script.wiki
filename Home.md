@@ -6,7 +6,9 @@ Welcome to the B3Script wiki!
 
 
 B3 is a javascript implementation of Basic, that is intended to run in the browser.
-It includes a full screen Basic editor.  B3 is based on generic (Commodore) Basic of the 70s, 80s and extends it do deal with HTML and web challenges.
+It includes a full screen Basic editor.  B3 is based on generic (Commodore) Basic of the 70s, 80s and aims to do deal with HTML and web challenges. 
+
+(NOTE: B3 is still in a very early state, so far there are hardly any web or graphics features implemented)
 
 ![](example1.png)
 
