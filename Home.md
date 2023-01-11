@@ -10,6 +10,13 @@ It includes a full screen Basic editor.  B3 is based on generic (Commodore) Basi
 
 (NOTE: B3 is still in a very early state, so far there are hardly any web or graphics features implemented)
 
+
+Go here to [Run directly](https://joystickandcursorkeys.github.io/B3Script/online) in your Browser
+
+or 
+
+Read Further below.
+
 ![](example1.png)
 
 
