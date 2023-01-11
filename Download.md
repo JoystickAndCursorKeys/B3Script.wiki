@@ -6,7 +6,7 @@ Beginners: Please use the "Latest Stable" version.
 [Latest Stable Version](https://github.com/JoystickAndCursorKeys/B3Script/wiki/distr/B3Script_v0.1.zip)
 
 
-[Version 0.1](https://github.com/JoystickAndCursorKeys/B3Script/wiki/distr/B3Script_v0.1.zip)
+[Version 0.7 alpha](https://github.com/JoystickAndCursorKeys/B3Script/raw/main/install-files/B3_0.7a.zip)
 
 
 # Installation
