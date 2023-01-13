@@ -20,7 +20,7 @@ If you want the easy way, you can host your project right here on GitHub.
 Browser are very strict about security nowadays, and have disabled many features, if they think they are not used securely.
 For example, loading an external library, from the local disk, is seen as insecure.  When working with HTML, you will find out, once 
 you get into Javascript, very quickly, you need a local webserver, due to blocking of features due to security.  
-This is unfortunately the status of Browsers in 2022.
+This is unfortunately the status of Browsers in 2023.
 
 # Local
 There are many webservers you can choose to install.  I recommend, start with something simple.
