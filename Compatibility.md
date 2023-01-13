@@ -31,8 +31,6 @@ The following foundation Basic commands and functions are supported:
 `next`
 `not`
 `or`
-`peek`
-`poke`
 `print`
 `read`
 `rem`
@@ -62,6 +60,10 @@ Partial implementation
 `time$`
 `pos`
 `fre`
+
+Alternative Implementation
+`peek`
+`poke`
 
 Will not support
 `sys`
