@@ -34,7 +34,7 @@ On that I can recommend is this one: [Commodore Basic on the C64 Wiki](https://w
 * HTML Commands
 * Embed in your HTML, and host it.
 # Compatibility
-Check here how compatible the emulator is with the Commodore 64.
+Check here how compatible B3 Script is with classic Basic.
 [Compatibility](https://github.com/JoystickAndCursorKeys/B3Script/wiki/Compatibility)
 
 
