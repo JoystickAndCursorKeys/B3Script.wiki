@@ -22,7 +22,11 @@ For example, loading an external library, from the local disk, is seen as insecu
 you get into Javascript, very quickly, you need a local webserver, due to blocking of features due to security.  
 This is unfortunately the status of Browsers in 2023.
 
-# Local
+So you have 2 main options.
+1. Install a local webserver
+2. Host your HTML page. For example right here on Github
+
+# Local Webserver
 There are many webservers you can choose to install.  I recommend, start with something simple.
 Here are some nice instructions that can help you get started:
 [Installing a simple webserver locally / Mozilla.org](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server)
