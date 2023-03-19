@@ -17,9 +17,7 @@ Visit the official [B3 Homepage](https://joystickandcursorkeys.github.io/B3Scrip
 or 
 
 Read Further below.
-
-![](example1.png)
-
+![image](https://user-images.githubusercontent.com/67828299/226189884-ca72b36b-92fa-454a-a340-709d34286460.png)
 
 For starting programming in Basic, there are many resources online.
 On that I can recommend is this one: [Commodore Basic on the C64 Wiki](https://www.c64-wiki.com/wiki/BASIC)
