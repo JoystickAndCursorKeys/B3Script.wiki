@@ -3,9 +3,9 @@
 You can choose the version of the package you want to download below.
 Beginners: Please use the "Latest Stable" version.
 
-[Latest Stable Version](https://github.com/JoystickAndCursorKeys/B3Script/raw/main/install-files/B3_0.84b.zip)
+[Latest Stable Version](https://github.com/JoystickAndCursorKeys/B3Script/raw/main/install-files/B3_0.841b.zip)
 
-[Version 0.84 beta](https://github.com/JoystickAndCursorKeys/B3Script/raw/main/install-files/B3_0.84b.zip)  
+[Version 0.841 beta](https://github.com/JoystickAndCursorKeys/B3Script/raw/main/install-files/B3_0.841b.zip)  
 [Version 0.83 beta](https://github.com/JoystickAndCursorKeys/B3Script/raw/main/install-files/B3_0.83b.zip)  
 [Version 0.82 beta](https://github.com/JoystickAndCursorKeys/B3Script/raw/main/install-files/B3_0.82b.zip)  
 [Version 0.81 alpha](https://github.com/JoystickAndCursorKeys/B3Script/raw/main/install-files/B3_0.81a.zip)  
